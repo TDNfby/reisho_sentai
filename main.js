@@ -13,7 +13,7 @@ client.once(Events.ClientReady, (c) => {
   console.log(`${c.user.tag} がログインしました！`);
 });
 
-const reisho_reply="冷　笑　戦　隊　参　上　‼️
+const reisho_reply=`冷　笑　戦　隊　参　上　‼️
 
 レッド❗️
 🟥「うおw」
@@ -26,9 +26,9 @@ const reisho_reply="冷　笑　戦　隊　参　上　‼️
 ピンク❗️
 🩷「あぁ、そういうノリ…😅w」
 
-お前のメッセージを冷笑しに来た❗️🤣🫵"
+お前のメッセージを冷笑しに来た❗️🤣🫵`
 
-const reisho_reisho_reply="冷　笑　冷　笑　怪　獣 　爆　誕　‼️
+const reisho_reisho_reply=`冷　笑　冷　笑　怪　獣 　爆　誕　‼️
 
 ゴジラ❗️ 🦖
 「ネットしか居場所ないんだねw」 
@@ -41,7 +41,7 @@ const reisho_reisho_reply="冷　笑　冷　笑　怪　獣 　爆　誕　‼�
 使徒❗️ 🔷 
 「チー牛発見w」 
 
-お前の冷笑を冷笑しに来た❗️🤣🫵"
+お前の冷笑を冷笑しに来た❗️🤣🫵`
 
 const ottosei_reply="オットセイの真似しまーすｗｗｗおうおうおうおうおｗｗwｗパァンッパァンッ(ヒレを叩く音)おうおうおうおうおうおうおうおｗｗｗｗパァンッパァンッ(ヒレを叩く音)ｗｗｗｗおうおうおうおうおうおｗｗｗｗｗパァンッパァンッ(ヒレを叩く音)ｗｗｗｗおうおうおうおうおうおｗｗｗｗｗパァンッパ"
 
@@ -64,7 +64,7 @@ client.on(Events.MessageCreate, async (message) => {
   const check=checkLoad()
   const reisho_detection=check[channel_id]?.reishodetection
   if (reisho_detection){
-  if (message.content ==='うお'||message.content ==='どわー'||message.content ==='きちー'||message.content ==='お、おう'||message.content ==='あぁ、そういうノリ'||message.content ===':sweat_face:'||message.content ==='冷　笑　冷　笑　怪　獣 　爆　誕　‼️
+  if (message.content ==='うお'||message.content ==='どわー'||message.content ==='きちー'||message.content ==='お、おう'||message.content ==='あぁ、そういうノリ'||message.content ===':sweat_face:'||message.content ===`冷　笑　冷　笑　怪　獣 　爆　誕　‼️
 
 ゴジラ❗️ 🦖
 「ネットしか居場所ないんだねw」 
@@ -77,7 +77,7 @@ client.on(Events.MessageCreate, async (message) => {
 使徒❗️ 🔷 
 「チー牛発見w」 
 
-お前の冷笑を冷笑しに来た❗️🤣🫵'){
+お前の冷笑を冷笑しに来た❗️🤣🫵`){
     await message.reply(reisho_reply)
   }
   }
