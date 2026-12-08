@@ -27,9 +27,9 @@ client.once(Events.ClientReady, async (c) => {
 client.on(Events.InteractionCreate, async (interaction) => {
   if (!interaction.isChatInputCommand()) return;
 
-  if (interaction.commandName === 'chinfo') {
+  if (interaction.commandName === 'reisho_set') {
     const channelId = interaction.channelId;
-    
+    const data=checkLoad
     await interaction.reply('このチャンネルの冷笑検出をオンにしました');
   }
 });
