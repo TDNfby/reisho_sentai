@@ -10,7 +10,7 @@ const commands = [
 
 client.once(Events.ClientReady, async (c) => {
   console.log(`${c.user.tag} でログインしました！`);
-}
+})
 
 client.on(Events.InteractionCreate, async (interaction) => {
   if (!interaction.isChatInputCommand()) return;
