@@ -43,6 +43,8 @@ const reisho_reisho_reply="冷　笑　冷　笑　怪　獣 　爆　誕　‼�
 
 お前の冷笑を冷笑しに来た❗️🤣🫵"
 
+const ottosei_reply="オットセイの真似しまーすｗｗｗおうおうおうおうおｗｗwｗパァンッパァンッ(ヒレを叩く音)おうおうおうおうおうおうおうおｗｗｗｗパァンッパァンッ(ヒレを叩く音)ｗｗｗｗおうおうおうおうおうおｗｗｗｗｗパァンッパァンッ(ヒレを叩く音)ｗｗｗｗおうおうおうおうおうおｗｗｗｗｗパァンッパ"
+
 const CHECK_FILE = "./command_check.json"
 
 function checkLoad() {
