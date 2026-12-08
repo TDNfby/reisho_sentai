@@ -1,4 +1,5 @@
-import { Client, Events, GatewayIntentBits } from 'discord.js';
+const { Client, Events, GatewayIntentBits } = require('discord.js');
+const fs = require("fs");
 
 const client = new Client({
   intents: [
@@ -41,8 +42,6 @@ const reisho_reisho_reply="冷　笑　冷　笑　怪　獣 　爆　誕　‼�
 「チー牛発見w」 
 
 お前の冷笑を冷笑しに来た❗️🤣🫵"
-
-const fs = require("fs");
 
 const CHECK_FILE = "./command_check.json"
 
