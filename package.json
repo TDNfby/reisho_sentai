@@ -1,0 +1,13 @@
+{
+  "name": "my-discord-bot",
+  "version": "1.0.0",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.x.x",
+    "dotenv": "^16.x.x"
+  }
+}
