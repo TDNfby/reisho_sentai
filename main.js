@@ -87,6 +87,7 @@ client.on(Events.MessageCreate, async (message) => {
 client.login(process.env.DISCORD_TOKEN);
 
 module.exports={
+  client,
   CHECK_FILE,
   checkLoad,
   checkSave,
