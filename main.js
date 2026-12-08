@@ -83,8 +83,8 @@ client.on(Events.MessageCreate, async (message) => {
   }
   else{return;}
 });
-
-client.login(process.env.DISCORD_TOKEN);
+const TOKEN=process.env.DISCORD_TOKEN
+client.login(TOKEN);
 
 module.exports={
   client,
