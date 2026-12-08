@@ -1,7 +1,5 @@
-// ① 必要な部品（クラス）をdiscord.jsから読み込む
 import { Client, Events, GatewayIntentBits } from 'discord.js';
 
-// ② Botの本体（client）を作成し、受け取る情報（Intents）を指定する
 const client = new Client({
   intents: [
     GatewayIntentBits.Guilds,
@@ -14,14 +12,26 @@ client.once(Events.ClientReady, (c) => {
   console.log(`${c.user.tag} がログインしました！`);
 });
 
-let reisho_reply=""
+let reisho_reply="冷　笑　戦　隊　参　上　‼️
+
+レッド❗️
+🟥「うおw」
+ブルー❗️
+🟦「きちーw」
+グリーン❗️
+🟩「どわーw」
+イエロー❗️
+🟨「お、おうw」
+ピンク❗️
+🩷「あぁ、そういうノリ…😅w」
+
+お前のメッセージを冷笑しに来た❗️🤣🫵"
 
 client.on(Events.MessageCreate, async (message) => {
   if (message.author.bot) return;
-
-  if (message.content === '!ping') {
-    await message.reply('Pong!')
-    return;
+  if ()
+  if (message.content ==='うお'||message.content ==='どわー') {
+    await message.reply(reisho_reply)
   }
 });
 
