@@ -87,6 +87,7 @@ const TOKEN=process.env.DISCORD_TOKEN
 client.login(TOKEN);
 
 module.exports={
+  TOKEN,
   client,
   CHECK_FILE,
   checkLoad,
