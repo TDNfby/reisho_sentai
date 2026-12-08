@@ -7,8 +7,6 @@ const commands = [
     .toJSON(),
 ];
 
-const client = new Client({ intents: [GatewayIntentBits.Guilds] });
-
 client.once(Events.ClientReady, async (c) => {
   console.log(`${c.user.tag} でログインしました！`);
 
@@ -36,5 +34,3 @@ client.on(Events.InteractionCreate, async (interaction) => {
     await interaction.reply('このチャンネルの冷笑検出をオンにしました');
   }
 });
-
-client.login(TOKEN);
