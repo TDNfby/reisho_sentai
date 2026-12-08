@@ -1,5 +1,5 @@
 const { Client, GatewayIntentBits, Events, REST, Routes, SlashCommandBuilder } = require('discord.js');
-const {checkLoad,checkSave,client,CHECK_FILE}=require('./main.js')
+const {checkLoad,checkSave,client,CHECK_FILE,TOKEN}=require('./main.js')
 
 const commands = [
   new SlashCommandBuilder()
