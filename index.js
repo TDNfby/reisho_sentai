@@ -27,7 +27,7 @@ client.on(Events.InteractionCreate, async (interaction) => {
 
   if (interaction.commandName === 'reisho_set') {
     const channel_id = interaction.channelId;
-    const check=checkLoad
+    const check=checkLoad()
     check[channel_id]={}
     check[channel_id]['reishodetection']=true
     checkSave(check)
