@@ -12,9 +12,8 @@ const commands = [
 
 client.once(Events.ClientReady, async (c) => {
   console.log(`${c.user.tag} でログインしました！`);
-}const rest = new REST({ version: '10' }).setToken(TOKEN);
-  (async () => {
-    try {
+const rest = new REST({ version: '10' }).setToken(TOKEN);
+  try {
       console.log('コマンドの登録を開始します...');
       await rest.put(
         Routes.applicationGuildCommands(clientId, guildId),
@@ -29,7 +28,7 @@ client.once(Events.ClientReady, async (c) => {
   } catch (error) {
     console.error(error);
   }
-})();)
+})
 
 client.on(Events.InteractionCreate, async (interaction) => {
   if (!interaction.isChatInputCommand()) return;
