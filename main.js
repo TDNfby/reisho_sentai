@@ -63,7 +63,20 @@ client.on(Events.MessageCreate, async (message) => {
   const check=checkLoad()
   const reisho_detection=check[channel_id]?.reishodetection
   if (reisho_detection){
-  if (message.content ==='うお'||message.content ==='どわー'||message.content ==='きちー'||message.content ==='お、おう'||message.content ==='あぁ、そういうノリ'||message.content ===':sweat_face:'||message.content ===''){
+  if (message.content ==='うお'||message.content ==='どわー'||message.content ==='きちー'||message.content ==='お、おう'||message.content ==='あぁ、そういうノリ'||message.content ===':sweat_face:'||message.content ==='冷　笑　冷　笑　怪　獣 　爆　誕　‼️
+
+ゴジラ❗️ 🦖
+「ネットしか居場所ないんだねw」 
+モスラ❗️ 🦋
+「陰キャさんおっすおっすw」 
+モズー❗️ 🧜 
+「なんでこんなのが流行ってるんやw」 
+ビッグスパイダー❗️ 🕷️ 
+「まだ小学生でそういうのかっこいいと思ってるのかもしれないけど今のうちに価値観を改めておいた方がこれからの人生素晴らしいものになると思うよ」 
+使徒❗️ 🔷 
+「チー牛発見w」 
+
+お前の冷笑を冷笑しに来た❗️🤣🫵'){
     await message.reply(reisho_reply)
   }
   }
