@@ -27,7 +27,20 @@ const reisho_reply="冷　笑　戦　隊　参　上　‼️
 
 お前のメッセージを冷笑しに来た❗️🤣🫵"
 
-const reisho_reisho_reply
+const reisho_reisho_reply="冷　笑　冷　笑　怪　獣 　爆　誕　‼️
+
+ゴジラ❗️ 🦖
+「ネットしか居場所ないんだねw」 
+モスラ❗️ 🦋
+「陰キャさんおっすおっすw」 
+モズー❗️ 🧜 
+「なんでこんなのが流行ってるんやw」 
+ビッグスパイダー❗️ 🕷️ 
+「まだ小学生でそういうのかっこいいと思ってるのかもしれないけど今のうちに価値観を改めておいた方がこれからの人生素晴らしいものになると思うよ」 
+使徒❗️ 🔷 
+「チー牛発見w」 
+
+お前の冷笑を冷笑しに来た❗️🤣🫵"
 
 const fs = require("fs");
 
@@ -46,9 +59,9 @@ function checkSave(data) {
 
 client.on(Events.MessageCreate, async (message) => {
   if (message.author.bot) return;
-  const channel_id=str(message.channel.id)
+  const channel_id=String(message.channel.id)
   const check=checkLoad()
-  const reisho_detection=check[channel_id]?."reishodetection"
+  const reisho_detection=check[channel_id]?.reishodetection
   if (reisho_detection){
   if (message.content ==='うお'||message.content ==='どわー'||message.content ==='きちー'||message.content ==='お、おう'||message.content ==='あぁ、そういうノリ'||message.content ===':sweat_face:'||message.content ===''){
     await message.reply(reisho_reply)
@@ -57,5 +70,10 @@ client.on(Events.MessageCreate, async (message) => {
   else{return;}
 });
 
-
 client.login(process.env.DISCORD_TOKEN);
+
+module.exports={
+  CHECK_FILE,
+  checkLoad,
+  checkSave,
+};
